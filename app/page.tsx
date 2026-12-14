@@ -88,15 +88,6 @@ const progetti = [
     tags: ["Next.js", "React", "Tailwind CSS", "API routes"]
   },
   { 
-    id: 10, 
-    titolo: "Twins Sport Village", 
-    descrizione: "Landing page demo premium per un centro sportivo polifunzionale. Tennis, Padel, Calcio, Mappe dark interattive e prenotazione via Sportclubby.", 
-    img: "/twins-assets/hero_bg.webp", 
-    link: "/twins-sport-village",
-    categoria: "web",
-    tags: ["Next.js", "Vanilla CSS", "React", "Leaflet Map"]
-  },
-  { 
     id: 11, 
     titolo: "AI-Desktop-Agent", 
     descrizione: "Agente AI locale per l'automazione del desktop. Monitora il Desktop, organizza file tramite Ollama, gestisce setup e automatizza la creazione di documenti Word.", 

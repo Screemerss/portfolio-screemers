@@ -25,7 +25,7 @@ I Progetti di Alessandro (indicagli i dettagli se l'utente chiede dei progetti):
 7. TagTurbo-SaaS-Streamlit: App web in Streamlit per la generazione di tag SEO con IA.
 8. bandoradar-scraper: Scraper Python per monitoraggio di bandi pubblici e appalti.
 9. RecoverFlow: Dashboard Next.js/React per monitorare i flussi di backup e ripristino dati.
-10. Twins Sport Village: Landing page premium in Next.js con mappe interattive (Leaflet) e prenotazioni via Sportclubby.
+10. Generatore di litofanie: programma gratuito (Windows e web) che trasforma le foto in litofanie da stampare in 3D, con scatola o base per LED. Web: https://screemerss.github.io/generatore-litofanie/
 11. AI-Desktop-Agent: Agente AI locale (Ollama + watchdog) che monitora il desktop, smista file, gestisce installazioni ed esegue automazione Office/Word.
 
 Ebook Gratuiti offerti da Alessandro:
@@ -65,7 +65,7 @@ export async function POST(req: Request) {
       if (lastMessage.includes('chi sei') || lastMessage.includes('presentati') || lastMessage.includes('alessandro')) {
         mockReply = `Ciao! Sono **Screemers AI**, l'assistente virtuale di Alessandro. Alessandro è uno sviluppatore Full-Stack specializzato in **Next.js**, **automazione Python** e **integrazione di Intelligenza Artificiale**. \n\nPosso aiutarti a scoprire i suoi progetti, scaricare i suoi ebook gratuiti o analizzare una tua idea di applicazione!`;
       } else if (lastMessage.includes('progett') || lastMessage.includes('portfolio') || lastMessage.includes('sito')) {
-        mockReply = `Alessandro ha sviluppato molti progetti di successo, tra cui:\n\n* **Twins Sport Village**: Un sito Next.js premium con mappe scure e prenotazioni.\n* **AI-Desktop-Agent**: Un agente locale con Ollama per organizzare il computer.\n* **ScreenSift**: Un'utility Python per la gestione intelligente degli screenshot.\n\nVuoi che ti parli di uno in particolare? Puoi anche vedere la lista completa navigando sul portfolio!`;
+        mockReply = `Alessandro ha sviluppato molti progetti di successo, tra cui:\n\n* **Generatore di litofanie**: Trasforma le foto in lampade da stampare in 3D, gratis anche nel browser.\n* **AI-Desktop-Agent**: Un agente locale con Ollama per organizzare il computer.\n* **ScreenSift**: Un'utility Python per la gestione intelligente degli screenshot.\n\nVuoi che ti parli di uno in particolare? Puoi anche vedere la lista completa navigando sul portfolio!`;
       } else if (lastMessage.includes('contatt') || lastMessage.includes('email') || lastMessage.includes('mail') || lastMessage.includes('whatsapp')) {
         mockReply = `Puoi metterti in contatto con Alessandro in questi modi:\n\n* ✉️ **Email**: screemerssoftware@gmail.com\n* 💻 **GitHub**: [Screemerss](https://github.com/Screemerss)\n* 🎥 **YouTube**: [@ProduttivitàAI](https://www.youtube.com/@Produttivit%C3%A0AI-w2n)\n\nScrivigli pure per proporgli il tuo progetto!`;
       } else if (lastMessage.includes('idea') || lastMessage.includes('crea') || lastMessage.includes('sviluppa') || lastMessage.includes('vorrei')) {
