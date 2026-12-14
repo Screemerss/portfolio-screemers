@@ -10,7 +10,7 @@ const progetti = [
     id: 1, 
     titolo: "ScreenSift", 
     descrizione: "Utility di automazione desktop per lo screening visivo, classificazione automatica e gestione massiva di file immagine e screenshot.", 
-    img: "/projects/1.png", 
+    img: "/projects/1.webp", 
     link: "https://github.com/Screemerss/ScreenSift",
     categoria: "desktop",
     tags: ["Python", "Automation", "GUI", "OS Integration"]
@@ -19,7 +19,7 @@ const progetti = [
     id: 2, 
     titolo: "PyrographyAssistantPro", 
     descrizione: "Software desktop di assistenza avanzata per la pirografia. Consente la calibrazione dell'immagine e la simulazione delle bruciature su legno.", 
-    img: "/projects/2.png", 
+    img: "/projects/2.webp", 
     link: "https://github.com/Screemerss/portfolio-screemers",
     categoria: "desktop",
     tags: ["Python", "Image Processing", "Pillow", "Tkinter"]
@@ -28,7 +28,7 @@ const progetti = [
     id: 3, 
     titolo: "PC-Facile", 
     descrizione: "Applicazione di supporto tecnico e utility di sistema semplificata per l'ottimizzazione di Windows ad uso di utenti non esperti.", 
-    img: "/projects/3.png", 
+    img: "/projects/3.webp", 
     link: "https://github.com/Screemerss/PC-Facile",
     categoria: "utility",
     tags: ["Batch", "PowerShell", "System Support", "Windows"]
@@ -37,7 +37,7 @@ const progetti = [
     id: 4, 
     titolo: "DataCleansePro", 
     descrizione: "Software professionale per la pulizia, formattazione, deduplica e ottimizzazione di grandi set di dati aziendali.", 
-    img: "/projects/4.png", 
+    img: "/projects/4.webp", 
     link: "https://github.com/Screemerss/DataClensePro",
     categoria: "utility",
     tags: ["Python", "Pandas", "OpenPyXL", "Data Science"]
@@ -46,7 +46,7 @@ const progetti = [
     id: 5, 
     titolo: "Smart-File-Organizer", 
     descrizione: "Strumento intelligente per l'organizzazione e lo smistamento automatico dei file in base a estensioni, date e metadati.", 
-    img: "/projects/5.png", 
+    img: "/projects/5.webp", 
     link: "https://github.com/Screemerss/Smart-File-Organizer",
     categoria: "automation",
     tags: ["Python", "Scripting", "Watchdog", "File System"]
@@ -55,7 +55,7 @@ const progetti = [
     id: 6, 
     titolo: "excel-merger-tool", 
     descrizione: "Utility di produttività per unire e combinare più fogli di calcolo Excel complessi mantenendo la formattazione originale.", 
-    img: "/projects/6.png", 
+    img: "/projects/6.webp", 
     link: "https://github.com/Screemerss/excel-merger-tool",
     categoria: "utility",
     tags: ["Python", "Excel", "Data Wrangling", "Pandas"]
@@ -64,7 +64,7 @@ const progetti = [
     id: 7, 
     titolo: "TagTurbo-SaaS-Streamlit", 
     descrizione: "Applicazione web SaaS sviluppata in Streamlit per la generazione di tag intelligenti ed ottimizzazione SEO basata su IA.", 
-    img: "/projects/7.png", 
+    img: "/projects/7.webp", 
     link: "https://github.com/Screemerss/TagTurbo-SaaS-Streamlit",
     categoria: "web",
     tags: ["Streamlit", "SaaS", "SEO", "AI API"]
@@ -73,7 +73,7 @@ const progetti = [
     id: 8, 
     titolo: "bandoradar-scraper", 
     descrizione: "Scraper automatizzato ad alte prestazioni per il monitoraggio quotidiano e la raccolta notificata di bandi pubblici e appalti.", 
-    img: "/projects/8.png", 
+    img: "/projects/8.webp", 
     link: "https://github.com/Screemerss/bandoradar-scraper",
     categoria: "automation",
     tags: ["Python", "BeautifulSoup", "Scrapy", "Notifications"]
@@ -82,7 +82,7 @@ const progetti = [
     id: 9, 
     titolo: "RecoverFlow", 
     descrizione: "Dashboard web per il monitoraggio dei flussi di backup e ripristino dati di sistema con reportistica email automatica.", 
-    img: "/projects/9.png", 
+    img: "/projects/9.webp", 
     link: "https://github.com/Screemerss/RecoverFlow",
     categoria: "web",
     tags: ["Next.js", "React", "Tailwind CSS", "API routes"]
@@ -91,7 +91,7 @@ const progetti = [
     id: 10, 
     titolo: "Twins Sport Village", 
     descrizione: "Landing page demo premium per un centro sportivo polifunzionale. Tennis, Padel, Calcio, Mappe dark interattive e prenotazione via Sportclubby.", 
-    img: "/twins-assets/hero_bg.jpg", 
+    img: "/twins-assets/hero_bg.webp", 
     link: "/twins-sport-village",
     categoria: "web",
     tags: ["Next.js", "Vanilla CSS", "React", "Leaflet Map"]
@@ -100,7 +100,7 @@ const progetti = [
     id: 11, 
     titolo: "AI-Desktop-Agent", 
     descrizione: "Agente AI locale per l'automazione del desktop. Monitora il Desktop, organizza file tramite Ollama, gestisce setup e automatizza la creazione di documenti Word.", 
-    img: "/projects/11.png", 
+    img: "/projects/11.webp", 
     link: "https://github.com/Screemerss/AI-Desktop-Agent",
     categoria: "desktop",
     tags: ["Python", "Ollama", "AI Agent", "Desktop Automation", "Watchdog"]
@@ -296,7 +296,7 @@ export default function Home() {
             {/* Logo Contenitore */}
             <div className="w-12 h-12 overflow-hidden rounded-full bg-[#0b0f19] border border-gray-800 flex items-center justify-center p-1 shadow-[0_0_15px_rgba(138,43,226,0.15)] transition-transform hover:scale-105 duration-300">
               <img 
-                src="/logo_new.png" 
+                src="/logo_new.webp" 
                 alt="Screemers Logo" 
                 className="w-full h-full object-contain rounded-full"
                 onError={(e) => {

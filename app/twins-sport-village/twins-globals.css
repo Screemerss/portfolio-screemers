@@ -295,7 +295,7 @@
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background-image: url('/twins-assets/hero_bg.jpg');
+    background-image: url('/twins-assets/hero_bg.webp');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

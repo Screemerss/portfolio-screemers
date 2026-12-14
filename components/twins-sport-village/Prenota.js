@@ -74,7 +74,7 @@ export default function Prenota() {
                   <i className="fa-solid fa-magnifying-glass"></i>
                 </div>
                 <div className="app-center-card">
-                  <div className="app-img" style={{ backgroundImage: "url('/twins-assets/padel_court.jpg')" }}></div>
+                  <div className="app-img" style={{ backgroundImage: "url('/twins-assets/padel_court.webp')" }}></div>
                   <div className="app-details">
                     <h3>TWINS SPORT VILLAGE</h3>
                     <p><i className="fa-solid fa-map-pin"></i> Nicosia (EN), Sicilia</p>
