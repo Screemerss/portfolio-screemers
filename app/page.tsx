@@ -6,6 +6,15 @@ import VisitsCounter from "@/components/VisitsCounter";
 
 // Progetti reali mappati direttamente dai repository GitHub
 const progetti = [
+  {
+    id: 12,
+    titolo: "Generatore di litofanie",
+    descrizione: "Trasforma le foto in litofanie da stampare in 3D, con la scatola o la base per il LED già pronta. 16 forme, puzzle e collage. Gratis nel browser e per Windows, in italiano e inglese.",
+    img: "/projects/12.webp",
+    link: "https://screemerss.github.io/generatore-litofanie/",
+    categoria: "web",
+    tags: ["JavaScript", "three.js", "Stampa 3D", "STL", "Python"]
+  },
   { 
     id: 1, 
     titolo: "ScreenSift", 
@@ -319,6 +328,9 @@ export default function Home() {
             <span className="px-3.5 py-1 text-xs font-mono border border-[#8A2BE2]/40 rounded-full bg-[#8A2BE2]/10 text-[#00D4FF] shadow-[0_0_15px_rgba(0,212,255,0.05)]">
               Disponibile Freelance
             </span>
+            <a href="https://ko-fi.com/screemerss" target="_blank" rel="noopener noreferrer" className="hidden sm:inline-flex items-center px-3.5 py-1 text-xs font-bold rounded-full bg-[#FF6B00] text-white hover:bg-[#ff8533] transition-colors">
+              ☕ Offrimi un caffè
+            </a>
           </div>
         </div>
       </header>
@@ -1307,6 +1319,7 @@ export default function Home() {
             <a href="https://github.com/Screemerss" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
             <a href="https://www.youtube.com/@Produttivit%C3%A0AI-w2n" target="_blank" rel="noopener noreferrer" className="hover:text-red-500 transition-colors">YouTube</a>
             <a href="mailto:screemerssoftware@gmail.com" className="hover:text-[#00D4FF] transition-colors">Email</a>
+            <a href="https://ko-fi.com/screemerss" target="_blank" rel="noopener noreferrer" className="hover:text-[#FF6B00] transition-colors">Ko-fi</a>
           </div>
         </div>
       </footer>
